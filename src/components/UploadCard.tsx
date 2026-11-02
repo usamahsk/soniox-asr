@@ -24,7 +24,7 @@ const LANG_OPTIONS: { value: LangCode; labelKey: keyof ReturnType<typeof makeT> 
   { value: 'multi', labelKey: 'langMulti' },
 ];
 
-const MAX_SIZE = 100 * 1024 * 1024;
+const MAX_SIZE = 300 * 1024 * 1024;
 
 export function UploadCard({ lang, uploading, uploadProgress, onUpload }: UploadCardProps) {
   const t = makeT(lang);
