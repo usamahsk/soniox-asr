@@ -41,7 +41,8 @@ Deno.serve(async (req) => {
       method: "POST",
       headers: { ...headers, "Content-Type": "application/json" },
       body: JSON.stringify({
-        model: "stt-async-v5",
+        // STT v6 (v5 is deprecated, removal Feb 1, 2027; v6 is API-compatible)
+        model: "stt-async-v6",
         audio_url: signed.signedUrl,
         language_hints: hints,
         enable_language_identification: true,

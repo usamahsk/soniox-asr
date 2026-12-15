@@ -1,7 +1,7 @@
 {
   "name": "soniox-asr",
   "version": "1.0.0",
-  "description": "GitHub Pages (UI) + Supabase Auth + Storage + Edge Functions + Soniox `stt-async-v5`. Arabic + Urdu/Hindi. 1h/day ≈ $3/mo.",
+  "description": "GitHub Pages (UI) + Supabase Auth + Storage + Edge Functions + Soniox `stt-async-v6`. Arabic + Urdu/Hindi. 1h/day ≈ $3/mo.",
   "main": "index.js",
   "directories": {
     "doc": "docs"
